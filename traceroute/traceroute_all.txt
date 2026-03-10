@@ -1,0 +1,742 @@
+
+
+======= EXECUȚIE DIN LOCAȚIA: ACASA =======
+===== Traceroute from ACASA to CHINA (103.235.46.115) =====
+Started from: 127.0.1.1
+
+Hop 1: Timeout
+Hop 2: 10.68.134.138
+
+IP: 10.68.134.138
+Hop 3: 138.197.249.48
+
+IP: 138.197.249.48
+COUNTRY: DE
+REGION: Hesse
+CITY: Frankfurt am Main
+LOCATION: 50.1155,8.6842
+Hop 4: 143.244.192.112
+
+IP: 143.244.192.112
+COUNTRY: NL
+REGION: Flevoland
+CITY: Lelystad
+LOCATION: 52.5083,5.4750
+Hop 5: Timeout
+Hop 6: 143.244.224.105
+
+IP: 143.244.224.105
+COUNTRY: US
+REGION: Colorado
+CITY: Broomfield
+LOCATION: 39.8854,-105.1139
+Hop 7: 83.231.214.45
+
+IP: 83.231.214.45
+COUNTRY: DE
+REGION: Hesse
+CITY: Frankfurt am Main
+LOCATION: 50.1155,8.6842
+Hop 8: 129.250.2.8
+
+IP: 129.250.2.8
+HOSTNAME: ae-16.r27.frnkge13.de.bb.gin.ntt.net
+COUNTRY: DE
+REGION: Hesse
+CITY: Frankfurt am Main
+LOCATION: 50.1155,8.6842
+Hop 9: Timeout
+Hop 10: Timeout
+Hop 11: Timeout
+Hop 12: 129.250.7.13
+
+IP: 129.250.7.13
+HOSTNAME: ae-13.r29.tkokhk01.hk.bb.gin.ntt.net
+COUNTRY: HK
+REGION: Hong Kong
+CITY: Hong Kong
+LOCATION: 22.2783,114.1747
+Hop 13: 129.250.2.199
+
+IP: 129.250.2.199
+HOSTNAME: ae-24.a01.chwahk03.hk.bb.gin.ntt.net
+COUNTRY: HK
+REGION: Hong Kong
+CITY: Hong Kong
+LOCATION: 22.2783,114.1747
+Hop 14: 203.131.246.190
+
+IP: 203.131.246.190
+COUNTRY: HK
+REGION: Hong Kong
+CITY: Hong Kong
+LOCATION: 22.2783,114.1747
+Hop 15: Timeout
+Hop 16: Timeout
+Hop 17: Timeout
+Hop 18: Timeout
+Hop 19: Timeout
+Hop 20: Timeout
+Hop 21: Timeout
+Hop 22: Timeout
+Hop 23: Timeout
+Hop 24: Timeout
+Hop 25: Timeout
+Hop 26: Timeout
+Hop 27: Timeout
+Hop 28: Timeout
+Hop 29: Timeout
+Hop 30: Timeout
+===== Traceroute from ACASA to AFRICA (197.103.130.130) =====
+Started from: 127.0.1.1
+
+Hop 1: Timeout
+Hop 2: 10.68.134.136
+
+IP: 10.68.134.136
+Hop 3: Timeout
+Hop 4: 143.244.192.112
+
+IP: 143.244.192.112
+COUNTRY: NL
+REGION: Flevoland
+CITY: Lelystad
+LOCATION: 52.5083,5.4750
+Hop 5: Timeout
+Hop 6: Timeout
+Hop 7: 143.244.226.254
+
+IP: 143.244.226.254
+COUNTRY: US
+REGION: Colorado
+CITY: Broomfield
+LOCATION: 39.8854,-105.1139
+Hop 8: 195.66.224.198
+
+IP: 195.66.224.198
+HOSTNAME: te0-3-1-0.core1b-dock.isnet.net
+COUNTRY: GB
+REGION: England
+CITY: London
+LOCATION: 51.5085,-0.1257
+Hop 9: 168.209.100.213
+
+IP: 168.209.100.213
+HOSTNAME: core1b-pkl-ten-ge-0-6-0-1.ip.ddii.network
+COUNTRY: ZA
+REGION: Gauteng
+CITY: Johannesburg
+LOCATION: -26.2023,28.0436
+Hop 10: 168.209.1.200
+
+IP: 168.209.1.200
+HOSTNAME: za-gp-pkl-hpe-1-fo-0-1-0-1-0sub102.ip.ddii.network
+COUNTRY: ZA
+REGION: Gauteng
+CITY: Johannesburg
+LOCATION: -26.2023,28.0436
+Hop 11: 168.209.129.136
+
+IP: 168.209.129.136
+HOSTNAME: za-gp-pkl-p-1-be-111.ip.ddii.network
+COUNTRY: ZA
+REGION: Gauteng
+CITY: Johannesburg
+LOCATION: -26.2023,28.0436
+Hop 12: 168.209.90.94
+
+IP: 168.209.90.94
+COUNTRY: ZA
+REGION: Gauteng
+CITY: Johannesburg
+LOCATION: -26.2023,28.0436
+Hop 13: 168.209.131.145
+
+IP: 168.209.131.145
+HOSTNAME: za-gp-bry-hpe-1-be-211.ip.ddii.network
+COUNTRY: ZA
+REGION: Gauteng
+CITY: Johannesburg
+LOCATION: -26.2023,28.0436
+Hop 14: 197.103.130.130
+
+IP: 197.103.130.130
+COUNTRY: ZA
+REGION: Gauteng
+CITY: Westonaria
+LOCATION: -26.3191,27.6486
+Destination reached!
+
+===== Traceroute from ACASA to AUSTRALIA (23.35.228.93) =====
+Started from: 127.0.1.1
+
+Hop 1: Timeout
+Hop 2: 10.68.134.134
+
+IP: 10.68.134.134
+Hop 3: 138.197.249.56
+
+IP: 138.197.249.56
+COUNTRY: DE
+REGION: Hesse
+CITY: Frankfurt am Main
+LOCATION: 50.1155,8.6842
+Hop 4: 143.244.192.108
+
+IP: 143.244.192.108
+COUNTRY: NL
+REGION: Flevoland
+CITY: Lelystad
+LOCATION: 52.5083,5.4750
+Hop 5: Timeout
+Hop 6: 143.244.224.107
+
+IP: 143.244.224.107
+COUNTRY: US
+REGION: Colorado
+CITY: Broomfield
+LOCATION: 39.8854,-105.1139
+Hop 7: 62.69.146.12
+
+IP: 62.69.146.12
+HOSTNAME: ecix-fra2.netarch.akamai.com
+COUNTRY: DE
+REGION: Hesse
+CITY: Frankfurt am Main
+LOCATION: 50.1155,8.6842
+Hop 8: 192.168.192.137
+
+IP: 192.168.192.137
+Hop 9: 192.168.232.17
+
+IP: 192.168.232.17
+Hop 10: 192.168.237.141
+
+IP: 192.168.237.141
+Hop 11: Timeout
+Hop 12: Timeout
+Hop 13: Timeout
+Hop 14: Timeout
+Hop 15: Timeout
+Hop 16: Timeout
+Hop 17: Timeout
+Hop 18: Timeout
+Hop 19: Timeout
+Hop 20: Timeout
+Hop 21: Timeout
+Hop 22: Timeout
+Hop 23: Timeout
+Hop 24: Timeout
+Hop 25: 146.56.137.198
+
+IP: 146.56.137.198
+COUNTRY: KR
+REGION: Seoul
+CITY: Paripark
+LOCATION: 37.5308,126.8751
+Hop 26: Timeout
+Hop 27: Timeout
+Hop 28: Timeout
+Hop 29: Timeout
+Hop 30: Timeout
+
+
+======= EXECUȚIE DIN LOCAȚIA: ACASA =======
+===== Traceroute from ACASA to CHINA (103.235.46.102) =====
+Started from: 127.0.1.1
+
+Hop 1: Timeout
+Hop 2: 10.68.134.136
+
+IP: 10.68.134.136
+Hop 3: Timeout
+Hop 4: 143.244.192.106
+
+IP: 143.244.192.106
+COUNTRY: NL
+REGION: Flevoland
+CITY: Lelystad
+LOCATION: 52.5083,5.4750
+Hop 5: Timeout
+Hop 6: 143.244.224.113
+
+IP: 143.244.224.113
+COUNTRY: US
+REGION: Colorado
+CITY: Broomfield
+LOCATION: 39.8854,-105.1139
+Hop 7: 83.231.214.45
+
+IP: 83.231.214.45
+COUNTRY: DE
+REGION: Hesse
+CITY: Frankfurt am Main
+LOCATION: 50.1155,8.6842
+Hop 8: 129.250.2.8
+
+IP: 129.250.2.8
+HOSTNAME: ae-16.r27.frnkge13.de.bb.gin.ntt.net
+COUNTRY: DE
+REGION: Hesse
+CITY: Frankfurt am Main
+LOCATION: 50.1155,8.6842
+Hop 9: Timeout
+Hop 10: Timeout
+Hop 11: Timeout
+Hop 12: 129.250.7.67
+
+IP: 129.250.7.67
+HOSTNAME: ae-12.r29.tkokhk01.hk.bb.gin.ntt.net
+COUNTRY: HK
+REGION: Hong Kong
+CITY: Hong Kong
+LOCATION: 22.2783,114.1747
+Hop 13: 129.250.2.199
+
+IP: 129.250.2.199
+HOSTNAME: ae-24.a01.chwahk03.hk.bb.gin.ntt.net
+COUNTRY: HK
+REGION: Hong Kong
+CITY: Hong Kong
+LOCATION: 22.2783,114.1747
+Hop 14: 203.131.246.190
+
+IP: 203.131.246.190
+COUNTRY: HK
+REGION: Hong Kong
+CITY: Hong Kong
+LOCATION: 22.2783,114.1747
+Hop 15: Timeout
+Hop 16: Timeout
+Hop 17: Timeout
+Hop 18: Timeout
+Hop 19: Timeout
+Hop 20: Timeout
+Hop 21: Timeout
+Hop 22: Timeout
+Hop 23: Timeout
+Hop 24: Timeout
+Hop 25: Timeout
+Hop 26: Timeout
+Hop 27: Timeout
+Hop 28: Timeout
+Hop 29: Timeout
+Hop 30: Timeout
+===== Traceroute from ACASA to AFRICA (197.103.130.130) =====
+Started from: 127.0.1.1
+
+Hop 1: Timeout
+Hop 2: 10.68.134.140
+
+IP: 10.68.134.140
+Hop 3: 138.197.249.62
+
+IP: 138.197.249.62
+COUNTRY: DE
+REGION: Hesse
+CITY: Frankfurt am Main
+LOCATION: 50.1155,8.6842
+Hop 4: 143.244.192.118
+
+IP: 143.244.192.118
+COUNTRY: NL
+REGION: Flevoland
+CITY: Lelystad
+LOCATION: 52.5083,5.4750
+Hop 5: Timeout
+Hop 6: Timeout
+Hop 7: 143.244.226.254
+
+IP: 143.244.226.254
+COUNTRY: US
+REGION: Colorado
+CITY: Broomfield
+LOCATION: 39.8854,-105.1139
+Hop 8: 195.66.236.198
+
+IP: 195.66.236.198
+HOSTNAME: te0-3-1-0.core2b-dock.isnet.net
+COUNTRY: GB
+REGION: England
+CITY: London
+LOCATION: 51.5085,-0.1257
+Hop 9: 168.209.201.94
+
+IP: 168.209.201.94
+HOSTNAME: core2b-pkl-pos-0-7-5-0.ip.ddii.network
+COUNTRY: ZA
+REGION: Gauteng
+CITY: Johannesburg
+LOCATION: -26.2023,28.0436
+Hop 10: 196.26.0.201
+
+IP: 196.26.0.201
+COUNTRY: ZA
+REGION: Gauteng
+CITY: Johannesburg
+LOCATION: -26.2023,28.0436
+Hop 11: 168.209.129.138
+
+IP: 168.209.129.138
+HOSTNAME: za-gp-pkl-p-1-be-112.ip.ddii.network
+COUNTRY: ZA
+REGION: Gauteng
+CITY: Johannesburg
+LOCATION: -26.2023,28.0436
+Hop 12: 168.209.90.94
+
+IP: 168.209.90.94
+COUNTRY: ZA
+REGION: Gauteng
+CITY: Johannesburg
+LOCATION: -26.2023,28.0436
+Hop 13: 168.209.131.145
+
+IP: 168.209.131.145
+HOSTNAME: za-gp-bry-hpe-1-be-211.ip.ddii.network
+COUNTRY: ZA
+REGION: Gauteng
+CITY: Johannesburg
+LOCATION: -26.2023,28.0436
+Hop 14: 197.103.130.130
+
+IP: 197.103.130.130
+COUNTRY: ZA
+REGION: Gauteng
+CITY: Westonaria
+LOCATION: -26.3191,27.6486
+Destination reached!
+
+===== Traceroute from ACASA to AUSTRALIA (69.192.160.93) =====
+Started from: 127.0.1.1
+
+Hop 1: Timeout
+Hop 2: 10.68.134.132
+
+IP: 10.68.134.132
+Hop 3: 138.197.249.62
+
+IP: 138.197.249.62
+COUNTRY: DE
+REGION: Hesse
+CITY: Frankfurt am Main
+LOCATION: 50.1155,8.6842
+Hop 4: 143.244.192.110
+
+IP: 143.244.192.110
+COUNTRY: NL
+REGION: Flevoland
+CITY: Lelystad
+LOCATION: 52.5083,5.4750
+Hop 5: Timeout
+Hop 6: 143.244.224.107
+
+IP: 143.244.224.107
+COUNTRY: US
+REGION: Colorado
+CITY: Broomfield
+LOCATION: 39.8854,-105.1139
+Hop 7: 62.69.146.12
+
+IP: 62.69.146.12
+HOSTNAME: ecix-fra2.netarch.akamai.com
+COUNTRY: DE
+REGION: Hesse
+CITY: Frankfurt am Main
+LOCATION: 50.1155,8.6842
+Hop 8: 192.168.192.135
+
+IP: 192.168.192.135
+Hop 9: 192.168.232.5
+
+IP: 192.168.232.5
+Hop 10: 192.168.234.19
+
+IP: 192.168.234.19
+Hop 11: Timeout
+Hop 12: Timeout
+Hop 13: Timeout
+Hop 14: Timeout
+Hop 15: Timeout
+Hop 16: Timeout
+Hop 17: Timeout
+Hop 18: Timeout
+Hop 19: Timeout
+Hop 20: Timeout
+Hop 21: 117.50.37.148
+
+IP: 117.50.37.148
+HOSTNAME: jinshi2.shop
+COUNTRY: CN
+REGION: Shanghai
+CITY: Shanghai
+LOCATION: 31.2222,121.4581
+Hop 22: Timeout
+Hop 23: Timeout
+Hop 24: Timeout
+Hop 25: Timeout
+Hop 26: Timeout
+Hop 27: Timeout
+Hop 28: Timeout
+Hop 29: Timeout
+Hop 30: Timeout
+
+
+======= EXECUȚIE DIN LOCAȚIA: ACASA =======
+===== Traceroute from ACASA to CHINA (103.235.46.115) =====
+Started from: 127.0.1.1
+
+Hop 1: Timeout după 3 încercări
+Hop 2: 10.68.134.144
+
+IP: 10.68.134.144
+Hop 3: 138.197.249.56
+
+IP: 138.197.249.56
+COUNTRY: DE
+REGION: Hesse
+CITY: Frankfurt am Main
+LOCATION: 50.1155,8.6842
+Hop 4: 143.244.192.116
+
+IP: 143.244.192.116
+COUNTRY: NL
+REGION: Flevoland
+CITY: Lelystad
+LOCATION: 52.5083,5.4750
+Hop 5: Timeout după 3 încercări
+Hop 6: 143.244.224.113
+
+IP: 143.244.224.113
+COUNTRY: US
+REGION: Colorado
+CITY: Broomfield
+LOCATION: 39.8854,-105.1139
+Hop 7: 83.231.214.45
+
+IP: 83.231.214.45
+COUNTRY: DE
+REGION: Hesse
+CITY: Frankfurt am Main
+LOCATION: 50.1155,8.6842
+Hop 8: 129.250.2.8
+
+IP: 129.250.2.8
+HOSTNAME: ae-16.r27.frnkge13.de.bb.gin.ntt.net
+COUNTRY: DE
+REGION: Hesse
+CITY: Frankfurt am Main
+LOCATION: 50.1155,8.6842
+Hop 9: Timeout după 3 încercări
+Hop 10: Timeout după 3 încercări
+Hop 11: Timeout după 3 încercări
+Hop 12: 129.250.7.13
+
+IP: 129.250.7.13
+HOSTNAME: ae-13.r29.tkokhk01.hk.bb.gin.ntt.net
+COUNTRY: HK
+REGION: Hong Kong
+CITY: Hong Kong
+LOCATION: 22.2783,114.1747
+Hop 13: 129.250.2.199
+
+IP: 129.250.2.199
+HOSTNAME: ae-24.a01.chwahk03.hk.bb.gin.ntt.net
+COUNTRY: HK
+REGION: Hong Kong
+CITY: Hong Kong
+LOCATION: 22.2783,114.1747
+Hop 14: 203.131.246.190
+
+IP: 203.131.246.190
+COUNTRY: HK
+REGION: Hong Kong
+CITY: Hong Kong
+LOCATION: 22.2783,114.1747
+Hop 15: Timeout după 3 încercări
+Hop 16: Timeout după 3 încercări
+Hop 17: Timeout după 3 încercări
+Hop 18: Timeout după 3 încercări
+Hop 19: Timeout după 3 încercări
+Hop 20: Timeout după 3 încercări
+Hop 21: Timeout după 3 încercări
+Hop 22: Timeout după 3 încercări
+Hop 23: Timeout după 3 încercări
+Hop 24: Timeout după 3 încercări
+Hop 25: Timeout după 3 încercări
+Hop 26: Timeout după 3 încercări
+Hop 27: 45.150.240.132
+
+IP: 45.150.240.132
+HOSTNAME: user-45-150-240-132.dub02.ie.misaka.io
+COUNTRY: IE
+REGION: Leinster
+CITY: Dublin
+LOCATION: 53.3331,-6.2489
+Hop 28: Timeout după 3 încercări
+Hop 29: 120.202.35.43
+
+IP: 120.202.35.43
+COUNTRY: CN
+REGION: Shanghai
+CITY: Shanghai
+LOCATION: 31.2222,121.4581
+Hop 30: Timeout după 3 încercări
+===== Traceroute from ACASA to AFRICA (197.103.130.130) =====
+Started from: 127.0.1.1
+
+Hop 1: Timeout după 3 încercări
+Hop 2: 10.68.134.140
+
+IP: 10.68.134.140
+Hop 3: 138.197.249.54
+
+IP: 138.197.249.54
+COUNTRY: DE
+REGION: Hesse
+CITY: Frankfurt am Main
+LOCATION: 50.1155,8.6842
+Hop 4: 143.244.192.114
+
+IP: 143.244.192.114
+COUNTRY: NL
+REGION: Flevoland
+CITY: Lelystad
+LOCATION: 52.5083,5.4750
+Hop 5: Timeout după 3 încercări
+Hop 6: Timeout după 3 încercări
+Hop 7: 143.244.226.254
+
+IP: 143.244.226.254
+COUNTRY: US
+REGION: Colorado
+CITY: Broomfield
+LOCATION: 39.8854,-105.1139
+Hop 8: 195.66.236.198
+
+IP: 195.66.236.198
+HOSTNAME: te0-3-1-0.core2b-dock.isnet.net
+COUNTRY: GB
+REGION: England
+CITY: London
+LOCATION: 51.5085,-0.1257
+Hop 9: 168.209.201.94
+
+IP: 168.209.201.94
+HOSTNAME: core2b-pkl-pos-0-7-5-0.ip.ddii.network
+COUNTRY: ZA
+REGION: Gauteng
+CITY: Johannesburg
+LOCATION: -26.2023,28.0436
+Hop 10: 196.26.0.201
+
+IP: 196.26.0.201
+COUNTRY: ZA
+REGION: Gauteng
+CITY: Johannesburg
+LOCATION: -26.2023,28.0436
+Hop 11: 168.209.129.138
+
+IP: 168.209.129.138
+HOSTNAME: za-gp-pkl-p-1-be-112.ip.ddii.network
+COUNTRY: ZA
+REGION: Gauteng
+CITY: Johannesburg
+LOCATION: -26.2023,28.0436
+Hop 12: 168.209.90.94
+
+IP: 168.209.90.94
+COUNTRY: ZA
+REGION: Gauteng
+CITY: Johannesburg
+LOCATION: -26.2023,28.0436
+Hop 13: 168.209.131.145
+
+IP: 168.209.131.145
+HOSTNAME: za-gp-bry-hpe-1-be-211.ip.ddii.network
+COUNTRY: ZA
+REGION: Gauteng
+CITY: Johannesburg
+LOCATION: -26.2023,28.0436
+Hop 14: 197.103.130.130
+
+IP: 197.103.130.130
+COUNTRY: ZA
+REGION: Gauteng
+CITY: Westonaria
+LOCATION: -26.3191,27.6486
+Destination reached!
+
+===== Traceroute from ACASA to AUSTRALIA (23.35.228.93) =====
+Started from: 127.0.1.1
+
+Hop 1: Timeout după 3 încercări
+Hop 2: 10.68.134.132
+
+IP: 10.68.134.132
+Hop 3: 138.197.249.54
+
+IP: 138.197.249.54
+COUNTRY: DE
+REGION: Hesse
+CITY: Frankfurt am Main
+LOCATION: 50.1155,8.6842
+Hop 4: 143.244.192.114
+
+IP: 143.244.192.114
+COUNTRY: NL
+REGION: Flevoland
+CITY: Lelystad
+LOCATION: 52.5083,5.4750
+Hop 5: Timeout după 3 încercări
+Hop 6: 143.244.224.107
+
+IP: 143.244.224.107
+COUNTRY: US
+REGION: Colorado
+CITY: Broomfield
+LOCATION: 39.8854,-105.1139
+Hop 7: 62.69.146.12
+
+IP: 62.69.146.12
+HOSTNAME: ecix-fra2.netarch.akamai.com
+COUNTRY: DE
+REGION: Hesse
+CITY: Frankfurt am Main
+LOCATION: 50.1155,8.6842
+Hop 8: 192.168.192.135
+
+IP: 192.168.192.135
+Hop 9: 192.168.227.151
+
+IP: 192.168.227.151
+Hop 10: 192.168.237.141
+
+IP: 192.168.237.141
+Hop 11: Timeout după 3 încercări
+Hop 12: Timeout după 3 încercări
+Hop 13: Timeout după 3 încercări
+Hop 14: Timeout după 3 încercări
+Hop 15: Timeout după 3 încercări
+Hop 16: Timeout după 3 încercări
+Hop 17: Timeout după 3 încercări
+Hop 18: Timeout după 3 încercări
+Hop 19: Timeout după 3 încercări
+Hop 20: Timeout după 3 încercări
+Hop 21: 195.49.215.183
+
+IP: 195.49.215.183
+HOSTNAME: trafo.kz
+COUNTRY: KZ
+REGION: Almaty
+CITY: Almaty
+LOCATION: 43.2500,76.9167
+Hop 22: Timeout după 3 încercări
+Hop 23: Timeout după 3 încercări
+Hop 24: Timeout după 3 încercări
+Hop 25: Timeout după 3 încercări
+Hop 26: Timeout după 3 încercări
+Hop 27: Timeout după 3 încercări
+Hop 28: Timeout după 3 încercări
+Hop 29: Timeout după 3 încercări
+Hop 30: Timeout după 3 încercări

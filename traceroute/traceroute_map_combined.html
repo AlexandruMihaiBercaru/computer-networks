@@ -1,0 +1,1107 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_5b21922ad60e6d3437bcb4b2a2c2a3c4 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_5b21922ad60e6d3437bcb4b2a2c2a3c4" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_5b21922ad60e6d3437bcb4b2a2c2a3c4 = L.map(
+                "map_5b21922ad60e6d3437bcb4b2a2c2a3c4",
+                {
+                    center: [44.4508, 26.0196],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 3,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_3d938bb67308366758285974ce88487a = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_3d938bb67308366758285974ce88487a.addTo(map_5b21922ad60e6d3437bcb4b2a2c2a3c4);
+        
+    
+            var marker_99963186d7b6bf11d5437fdb281b54b5 = L.marker(
+                [44.4508, 26.0196],
+                {
+}
+            ).addTo(map_5b21922ad60e6d3437bcb4b2a2c2a3c4);
+        
+    
+            var icon_8d94a8cef4e57ce30867e31cbe285e11 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b72a1efb0b85a734fecca5ca0050a1b2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d84c592a9e682efc6702077bf08b6673 = $(`<div id="html_d84c592a9e682efc6702077bf08b6673" style="width: 100.0%; height: 100.0%;">Your Location</div>`)[0];
+                popup_b72a1efb0b85a734fecca5ca0050a1b2.setContent(html_d84c592a9e682efc6702077bf08b6673);
+            
+        
+
+        marker_99963186d7b6bf11d5437fdb281b54b5.bindPopup(popup_b72a1efb0b85a734fecca5ca0050a1b2)
+        ;
+
+        
+    
+    
+                marker_99963186d7b6bf11d5437fdb281b54b5.setIcon(icon_8d94a8cef4e57ce30867e31cbe285e11);
+            
+    
+            var marker_7d33937442045c9a836f7b1074437635 = L.marker(
+                [50.1155, 8.6842],
+                {
+}
+            ).addTo(map_5b21922ad60e6d3437bcb4b2a2c2a3c4);
+        
+    
+            var icon_91b8dbe8dcdfad8c199ee7faa0290266 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f8bea01c4c9e6eaa7da3ce31a6e611b4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ea22b2129b2913868c420c14a7d4382f = $(`<div id="html_ea22b2129b2913868c420c14a7d4382f" style="width: 100.0%; height: 100.0%;">China Hop 1</div>`)[0];
+                popup_f8bea01c4c9e6eaa7da3ce31a6e611b4.setContent(html_ea22b2129b2913868c420c14a7d4382f);
+            
+        
+
+        marker_7d33937442045c9a836f7b1074437635.bindPopup(popup_f8bea01c4c9e6eaa7da3ce31a6e611b4)
+        ;
+
+        
+    
+    
+                marker_7d33937442045c9a836f7b1074437635.setIcon(icon_91b8dbe8dcdfad8c199ee7faa0290266);
+            
+    
+            var marker_b5e3bae8b69824a9e71611e39ccba00b = L.marker(
+                [52.5083, 5.475],
+                {
+}
+            ).addTo(map_5b21922ad60e6d3437bcb4b2a2c2a3c4);
+        
+    
+            var icon_f4b2181843f8d920325bc4d37b136aa7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ea562d5da9f621f6d8bade1c27179ca1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6344f67d23c17a8c85dd4c5ee3219639 = $(`<div id="html_6344f67d23c17a8c85dd4c5ee3219639" style="width: 100.0%; height: 100.0%;">China Hop 2</div>`)[0];
+                popup_ea562d5da9f621f6d8bade1c27179ca1.setContent(html_6344f67d23c17a8c85dd4c5ee3219639);
+            
+        
+
+        marker_b5e3bae8b69824a9e71611e39ccba00b.bindPopup(popup_ea562d5da9f621f6d8bade1c27179ca1)
+        ;
+
+        
+    
+    
+                marker_b5e3bae8b69824a9e71611e39ccba00b.setIcon(icon_f4b2181843f8d920325bc4d37b136aa7);
+            
+    
+            var marker_0109ae83fa5e475c6b840969363a8631 = L.marker(
+                [39.8854, -105.1139],
+                {
+}
+            ).addTo(map_5b21922ad60e6d3437bcb4b2a2c2a3c4);
+        
+    
+            var icon_d2d5b96d822d65a4d4f423c12370e389 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_faa11f109507bc90e3eb84bc345d1eef = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_09d8bf08fcd41b6cf727108fceed1984 = $(`<div id="html_09d8bf08fcd41b6cf727108fceed1984" style="width: 100.0%; height: 100.0%;">China Hop 3</div>`)[0];
+                popup_faa11f109507bc90e3eb84bc345d1eef.setContent(html_09d8bf08fcd41b6cf727108fceed1984);
+            
+        
+
+        marker_0109ae83fa5e475c6b840969363a8631.bindPopup(popup_faa11f109507bc90e3eb84bc345d1eef)
+        ;
+
+        
+    
+    
+                marker_0109ae83fa5e475c6b840969363a8631.setIcon(icon_d2d5b96d822d65a4d4f423c12370e389);
+            
+    
+            var marker_7c3bdb96f37c9d168f91515c2c1fa2bb = L.marker(
+                [50.1155, 8.6842],
+                {
+}
+            ).addTo(map_5b21922ad60e6d3437bcb4b2a2c2a3c4);
+        
+    
+            var icon_d36c19c44c446da3e33c1a88f4614d1d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d14bd8dcd26691c6a67e1a0be04d66f3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ff4cc90e99c4ae905cba334b192b2338 = $(`<div id="html_ff4cc90e99c4ae905cba334b192b2338" style="width: 100.0%; height: 100.0%;">China Hop 4</div>`)[0];
+                popup_d14bd8dcd26691c6a67e1a0be04d66f3.setContent(html_ff4cc90e99c4ae905cba334b192b2338);
+            
+        
+
+        marker_7c3bdb96f37c9d168f91515c2c1fa2bb.bindPopup(popup_d14bd8dcd26691c6a67e1a0be04d66f3)
+        ;
+
+        
+    
+    
+                marker_7c3bdb96f37c9d168f91515c2c1fa2bb.setIcon(icon_d36c19c44c446da3e33c1a88f4614d1d);
+            
+    
+            var marker_f9bcc7ea538cd52cba36c54f3c64cf61 = L.marker(
+                [50.1155, 8.6842],
+                {
+}
+            ).addTo(map_5b21922ad60e6d3437bcb4b2a2c2a3c4);
+        
+    
+            var icon_af8a27a2905b049c39940a3a509ba935 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7f9612da59bc6e6e8478c9b5d5b25c10 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a18948104a2a34f3506120dc80648d84 = $(`<div id="html_a18948104a2a34f3506120dc80648d84" style="width: 100.0%; height: 100.0%;">China Hop 5</div>`)[0];
+                popup_7f9612da59bc6e6e8478c9b5d5b25c10.setContent(html_a18948104a2a34f3506120dc80648d84);
+            
+        
+
+        marker_f9bcc7ea538cd52cba36c54f3c64cf61.bindPopup(popup_7f9612da59bc6e6e8478c9b5d5b25c10)
+        ;
+
+        
+    
+    
+                marker_f9bcc7ea538cd52cba36c54f3c64cf61.setIcon(icon_af8a27a2905b049c39940a3a509ba935);
+            
+    
+            var marker_b4fb6569e52f13c42c04df2bc9b8b0c8 = L.marker(
+                [22.2783, 114.1747],
+                {
+}
+            ).addTo(map_5b21922ad60e6d3437bcb4b2a2c2a3c4);
+        
+    
+            var icon_17aa9e039e832f58cf6879f8913f1409 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7b42ad08c9f0dab64fe057d4068db8b3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3892d055268d0f53b7c4e1ca6ad90ebf = $(`<div id="html_3892d055268d0f53b7c4e1ca6ad90ebf" style="width: 100.0%; height: 100.0%;">China Hop 6</div>`)[0];
+                popup_7b42ad08c9f0dab64fe057d4068db8b3.setContent(html_3892d055268d0f53b7c4e1ca6ad90ebf);
+            
+        
+
+        marker_b4fb6569e52f13c42c04df2bc9b8b0c8.bindPopup(popup_7b42ad08c9f0dab64fe057d4068db8b3)
+        ;
+
+        
+    
+    
+                marker_b4fb6569e52f13c42c04df2bc9b8b0c8.setIcon(icon_17aa9e039e832f58cf6879f8913f1409);
+            
+    
+            var marker_7c9ede1bdf0edb4b807fed737371a082 = L.marker(
+                [22.2783, 114.1747],
+                {
+}
+            ).addTo(map_5b21922ad60e6d3437bcb4b2a2c2a3c4);
+        
+    
+            var icon_2d69cf33b44e295f1e95f9a03462689c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2110bb5639ef367b6b398de7e51c5a5f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3422753a6257f7c3106a5be4873e8ecc = $(`<div id="html_3422753a6257f7c3106a5be4873e8ecc" style="width: 100.0%; height: 100.0%;">China Hop 7</div>`)[0];
+                popup_2110bb5639ef367b6b398de7e51c5a5f.setContent(html_3422753a6257f7c3106a5be4873e8ecc);
+            
+        
+
+        marker_7c9ede1bdf0edb4b807fed737371a082.bindPopup(popup_2110bb5639ef367b6b398de7e51c5a5f)
+        ;
+
+        
+    
+    
+                marker_7c9ede1bdf0edb4b807fed737371a082.setIcon(icon_2d69cf33b44e295f1e95f9a03462689c);
+            
+    
+            var marker_c0527998959256eda4ff6d0805a094f3 = L.marker(
+                [22.2783, 114.1747],
+                {
+}
+            ).addTo(map_5b21922ad60e6d3437bcb4b2a2c2a3c4);
+        
+    
+            var icon_912332dd32d69fc656e69737bede3daf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8c1bfef08a3e19626d18eb6bff6f20c6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ededf622636e8a0700f8044624599881 = $(`<div id="html_ededf622636e8a0700f8044624599881" style="width: 100.0%; height: 100.0%;">China Hop 8</div>`)[0];
+                popup_8c1bfef08a3e19626d18eb6bff6f20c6.setContent(html_ededf622636e8a0700f8044624599881);
+            
+        
+
+        marker_c0527998959256eda4ff6d0805a094f3.bindPopup(popup_8c1bfef08a3e19626d18eb6bff6f20c6)
+        ;
+
+        
+    
+    
+                marker_c0527998959256eda4ff6d0805a094f3.setIcon(icon_912332dd32d69fc656e69737bede3daf);
+            
+    
+            var marker_55d8f9ee9ebe8c85bdc5316809ecd2b4 = L.marker(
+                [53.3331, -6.2489],
+                {
+}
+            ).addTo(map_5b21922ad60e6d3437bcb4b2a2c2a3c4);
+        
+    
+            var icon_0da1e7b11f9969ebabe3a06c8d112639 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_435bbb2c9eb46db99e7bcceade520546 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_078c7aee86ea1ca9db7aa7a462e9bea8 = $(`<div id="html_078c7aee86ea1ca9db7aa7a462e9bea8" style="width: 100.0%; height: 100.0%;">China Hop 9</div>`)[0];
+                popup_435bbb2c9eb46db99e7bcceade520546.setContent(html_078c7aee86ea1ca9db7aa7a462e9bea8);
+            
+        
+
+        marker_55d8f9ee9ebe8c85bdc5316809ecd2b4.bindPopup(popup_435bbb2c9eb46db99e7bcceade520546)
+        ;
+
+        
+    
+    
+                marker_55d8f9ee9ebe8c85bdc5316809ecd2b4.setIcon(icon_0da1e7b11f9969ebabe3a06c8d112639);
+            
+    
+            var marker_a69c92cb50afc40ee3819616332be78a = L.marker(
+                [31.2222, 121.4581],
+                {
+}
+            ).addTo(map_5b21922ad60e6d3437bcb4b2a2c2a3c4);
+        
+    
+            var icon_7aca35c8556b13e04a7537432ae684a9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2c3edb9e4ebf67f03da023c1ef3324d7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6499b1252776e618c65258caef8d8030 = $(`<div id="html_6499b1252776e618c65258caef8d8030" style="width: 100.0%; height: 100.0%;">China Hop 10</div>`)[0];
+                popup_2c3edb9e4ebf67f03da023c1ef3324d7.setContent(html_6499b1252776e618c65258caef8d8030);
+            
+        
+
+        marker_a69c92cb50afc40ee3819616332be78a.bindPopup(popup_2c3edb9e4ebf67f03da023c1ef3324d7)
+        ;
+
+        
+    
+    
+                marker_a69c92cb50afc40ee3819616332be78a.setIcon(icon_7aca35c8556b13e04a7537432ae684a9);
+            
+    
+            var poly_line_dcda03ddc174bf05a69896fde04d309f = L.polyline(
+                [[44.4508, 26.0196], [50.1155, 8.6842], [52.5083, 5.475], [39.8854, -105.1139], [50.1155, 8.6842], [50.1155, 8.6842], [22.2783, 114.1747], [22.2783, 114.1747], [22.2783, 114.1747], [53.3331, -6.2489], [31.2222, 121.4581]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_5b21922ad60e6d3437bcb4b2a2c2a3c4);
+        
+    
+            var marker_aab91bc73c03320c6dcc1b683434d40f = L.marker(
+                [50.1155, 8.6842],
+                {
+}
+            ).addTo(map_5b21922ad60e6d3437bcb4b2a2c2a3c4);
+        
+    
+            var icon_1b7474e5a45496d15000814c8787503d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1d21c1054c51901e0552e00b138316de = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0a1f4b77c3fbe3e63b035ea180e666ad = $(`<div id="html_0a1f4b77c3fbe3e63b035ea180e666ad" style="width: 100.0%; height: 100.0%;">Africa Hop 1</div>`)[0];
+                popup_1d21c1054c51901e0552e00b138316de.setContent(html_0a1f4b77c3fbe3e63b035ea180e666ad);
+            
+        
+
+        marker_aab91bc73c03320c6dcc1b683434d40f.bindPopup(popup_1d21c1054c51901e0552e00b138316de)
+        ;
+
+        
+    
+    
+                marker_aab91bc73c03320c6dcc1b683434d40f.setIcon(icon_1b7474e5a45496d15000814c8787503d);
+            
+    
+            var marker_2b5dcaa229ee14537ca971b8f5566d3c = L.marker(
+                [52.5083, 5.475],
+                {
+}
+            ).addTo(map_5b21922ad60e6d3437bcb4b2a2c2a3c4);
+        
+    
+            var icon_3ab917220c4337752a3b9d4354e10614 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f6161cdf51c356db446097d4654c1ffa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_720abb1f95483ffa6f4ddf855bc12dad = $(`<div id="html_720abb1f95483ffa6f4ddf855bc12dad" style="width: 100.0%; height: 100.0%;">Africa Hop 2</div>`)[0];
+                popup_f6161cdf51c356db446097d4654c1ffa.setContent(html_720abb1f95483ffa6f4ddf855bc12dad);
+            
+        
+
+        marker_2b5dcaa229ee14537ca971b8f5566d3c.bindPopup(popup_f6161cdf51c356db446097d4654c1ffa)
+        ;
+
+        
+    
+    
+                marker_2b5dcaa229ee14537ca971b8f5566d3c.setIcon(icon_3ab917220c4337752a3b9d4354e10614);
+            
+    
+            var marker_f06f7dc5443d6a8acfd0a2571777b8de = L.marker(
+                [39.8854, -105.1139],
+                {
+}
+            ).addTo(map_5b21922ad60e6d3437bcb4b2a2c2a3c4);
+        
+    
+            var icon_2486403ffbcb2250380d33c3704aae76 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_78c9489d4a4e526402b1a388bc740e0f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_473fbd7a2ba295b8aa0eda085cea0da7 = $(`<div id="html_473fbd7a2ba295b8aa0eda085cea0da7" style="width: 100.0%; height: 100.0%;">Africa Hop 3</div>`)[0];
+                popup_78c9489d4a4e526402b1a388bc740e0f.setContent(html_473fbd7a2ba295b8aa0eda085cea0da7);
+            
+        
+
+        marker_f06f7dc5443d6a8acfd0a2571777b8de.bindPopup(popup_78c9489d4a4e526402b1a388bc740e0f)
+        ;
+
+        
+    
+    
+                marker_f06f7dc5443d6a8acfd0a2571777b8de.setIcon(icon_2486403ffbcb2250380d33c3704aae76);
+            
+    
+            var marker_f46919fb8660dd9aeb6ad656404d37e4 = L.marker(
+                [51.5085, -0.1257],
+                {
+}
+            ).addTo(map_5b21922ad60e6d3437bcb4b2a2c2a3c4);
+        
+    
+            var icon_645c7706a707a38b12a6625e0c70411a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0eca4bc77fc6fb46c7c4de1869e444f1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f7ef378f1c9b2a140cb94d957a3cefae = $(`<div id="html_f7ef378f1c9b2a140cb94d957a3cefae" style="width: 100.0%; height: 100.0%;">Africa Hop 4</div>`)[0];
+                popup_0eca4bc77fc6fb46c7c4de1869e444f1.setContent(html_f7ef378f1c9b2a140cb94d957a3cefae);
+            
+        
+
+        marker_f46919fb8660dd9aeb6ad656404d37e4.bindPopup(popup_0eca4bc77fc6fb46c7c4de1869e444f1)
+        ;
+
+        
+    
+    
+                marker_f46919fb8660dd9aeb6ad656404d37e4.setIcon(icon_645c7706a707a38b12a6625e0c70411a);
+            
+    
+            var marker_5520fba9dd53a0013ca238128262eb54 = L.marker(
+                [-26.2023, 28.0436],
+                {
+}
+            ).addTo(map_5b21922ad60e6d3437bcb4b2a2c2a3c4);
+        
+    
+            var icon_11c8d76566eeb424a995eeff6040651d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6bdf92bff1b813f6ba611c33cf3aadd0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_45107334e6647a2ed15b160f89944a78 = $(`<div id="html_45107334e6647a2ed15b160f89944a78" style="width: 100.0%; height: 100.0%;">Africa Hop 5</div>`)[0];
+                popup_6bdf92bff1b813f6ba611c33cf3aadd0.setContent(html_45107334e6647a2ed15b160f89944a78);
+            
+        
+
+        marker_5520fba9dd53a0013ca238128262eb54.bindPopup(popup_6bdf92bff1b813f6ba611c33cf3aadd0)
+        ;
+
+        
+    
+    
+                marker_5520fba9dd53a0013ca238128262eb54.setIcon(icon_11c8d76566eeb424a995eeff6040651d);
+            
+    
+            var marker_27cef8e38a114ebf63b77b8a10e96a1c = L.marker(
+                [-26.2023, 28.0436],
+                {
+}
+            ).addTo(map_5b21922ad60e6d3437bcb4b2a2c2a3c4);
+        
+    
+            var icon_2aab6cc7c2cc7a5e498f2b77c2132ae8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5cfc534e820b507622f381db238db86d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4e105cac95c2fa2f91a11cecc4cd14a9 = $(`<div id="html_4e105cac95c2fa2f91a11cecc4cd14a9" style="width: 100.0%; height: 100.0%;">Africa Hop 6</div>`)[0];
+                popup_5cfc534e820b507622f381db238db86d.setContent(html_4e105cac95c2fa2f91a11cecc4cd14a9);
+            
+        
+
+        marker_27cef8e38a114ebf63b77b8a10e96a1c.bindPopup(popup_5cfc534e820b507622f381db238db86d)
+        ;
+
+        
+    
+    
+                marker_27cef8e38a114ebf63b77b8a10e96a1c.setIcon(icon_2aab6cc7c2cc7a5e498f2b77c2132ae8);
+            
+    
+            var marker_a0477a9d5206e49d30892a5f57b718d5 = L.marker(
+                [-26.2023, 28.0436],
+                {
+}
+            ).addTo(map_5b21922ad60e6d3437bcb4b2a2c2a3c4);
+        
+    
+            var icon_53c42185205f45131ad4cbd79fb10334 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_89d1934d4701a95a1df9093c9b95fc96 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1bda1107935880b14a73d3f7d1f9869f = $(`<div id="html_1bda1107935880b14a73d3f7d1f9869f" style="width: 100.0%; height: 100.0%;">Africa Hop 7</div>`)[0];
+                popup_89d1934d4701a95a1df9093c9b95fc96.setContent(html_1bda1107935880b14a73d3f7d1f9869f);
+            
+        
+
+        marker_a0477a9d5206e49d30892a5f57b718d5.bindPopup(popup_89d1934d4701a95a1df9093c9b95fc96)
+        ;
+
+        
+    
+    
+                marker_a0477a9d5206e49d30892a5f57b718d5.setIcon(icon_53c42185205f45131ad4cbd79fb10334);
+            
+    
+            var marker_03c4e83bcb3d1f88adcb47d1f88e8d88 = L.marker(
+                [-26.2023, 28.0436],
+                {
+}
+            ).addTo(map_5b21922ad60e6d3437bcb4b2a2c2a3c4);
+        
+    
+            var icon_20e7f2d29f709685ca3172033f38b247 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_dcda20c1cb640680f95023fbdd44cecb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d4a059b97d2127f5d30314626ed2d669 = $(`<div id="html_d4a059b97d2127f5d30314626ed2d669" style="width: 100.0%; height: 100.0%;">Africa Hop 8</div>`)[0];
+                popup_dcda20c1cb640680f95023fbdd44cecb.setContent(html_d4a059b97d2127f5d30314626ed2d669);
+            
+        
+
+        marker_03c4e83bcb3d1f88adcb47d1f88e8d88.bindPopup(popup_dcda20c1cb640680f95023fbdd44cecb)
+        ;
+
+        
+    
+    
+                marker_03c4e83bcb3d1f88adcb47d1f88e8d88.setIcon(icon_20e7f2d29f709685ca3172033f38b247);
+            
+    
+            var marker_47feb274cd21d6fe9fc053397cc6bbf8 = L.marker(
+                [-26.2023, 28.0436],
+                {
+}
+            ).addTo(map_5b21922ad60e6d3437bcb4b2a2c2a3c4);
+        
+    
+            var icon_44c423aefa9ce416712164591078ed88 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1647379b697484bcaba0d7884e4c7bab = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c304ac0566f5196aee058e94d219c834 = $(`<div id="html_c304ac0566f5196aee058e94d219c834" style="width: 100.0%; height: 100.0%;">Africa Hop 9</div>`)[0];
+                popup_1647379b697484bcaba0d7884e4c7bab.setContent(html_c304ac0566f5196aee058e94d219c834);
+            
+        
+
+        marker_47feb274cd21d6fe9fc053397cc6bbf8.bindPopup(popup_1647379b697484bcaba0d7884e4c7bab)
+        ;
+
+        
+    
+    
+                marker_47feb274cd21d6fe9fc053397cc6bbf8.setIcon(icon_44c423aefa9ce416712164591078ed88);
+            
+    
+            var marker_d67290fce0f622ef47eb70f3f99f3aad = L.marker(
+                [-26.3191, 27.6486],
+                {
+}
+            ).addTo(map_5b21922ad60e6d3437bcb4b2a2c2a3c4);
+        
+    
+            var icon_4ab19cbc3bbf22a12d0f8279220f6361 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_480e54d371b385e5e6a08692b465b78d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c089a2ad153b89aa3c7b1b71589c2575 = $(`<div id="html_c089a2ad153b89aa3c7b1b71589c2575" style="width: 100.0%; height: 100.0%;">Africa Hop 10</div>`)[0];
+                popup_480e54d371b385e5e6a08692b465b78d.setContent(html_c089a2ad153b89aa3c7b1b71589c2575);
+            
+        
+
+        marker_d67290fce0f622ef47eb70f3f99f3aad.bindPopup(popup_480e54d371b385e5e6a08692b465b78d)
+        ;
+
+        
+    
+    
+                marker_d67290fce0f622ef47eb70f3f99f3aad.setIcon(icon_4ab19cbc3bbf22a12d0f8279220f6361);
+            
+    
+            var poly_line_fb949a8b286b91e550cd44726d5309e7 = L.polyline(
+                [[44.4508, 26.0196], [50.1155, 8.6842], [52.5083, 5.475], [39.8854, -105.1139], [51.5085, -0.1257], [-26.2023, 28.0436], [-26.2023, 28.0436], [-26.2023, 28.0436], [-26.2023, 28.0436], [-26.2023, 28.0436], [-26.3191, 27.6486]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_5b21922ad60e6d3437bcb4b2a2c2a3c4);
+        
+    
+            var marker_de6188b74c8adac92391db534a6f99e2 = L.marker(
+                [50.1155, 8.6842],
+                {
+}
+            ).addTo(map_5b21922ad60e6d3437bcb4b2a2c2a3c4);
+        
+    
+            var icon_f50e4dd76745fcdd743290c23cd0c894 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d5c9a99cb00043595abed186b0c46a84 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a0d175445dabd132adf477dfff82d4db = $(`<div id="html_a0d175445dabd132adf477dfff82d4db" style="width: 100.0%; height: 100.0%;">Australia Hop 1</div>`)[0];
+                popup_d5c9a99cb00043595abed186b0c46a84.setContent(html_a0d175445dabd132adf477dfff82d4db);
+            
+        
+
+        marker_de6188b74c8adac92391db534a6f99e2.bindPopup(popup_d5c9a99cb00043595abed186b0c46a84)
+        ;
+
+        
+    
+    
+                marker_de6188b74c8adac92391db534a6f99e2.setIcon(icon_f50e4dd76745fcdd743290c23cd0c894);
+            
+    
+            var marker_ddafe3ed314996d79c0cfa5631b7eb4d = L.marker(
+                [52.5083, 5.475],
+                {
+}
+            ).addTo(map_5b21922ad60e6d3437bcb4b2a2c2a3c4);
+        
+    
+            var icon_9d10c599b993dad61ab4fca405575e9b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_13bbfd2a374880350358eed889f53816 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f2af95fb8f5a51d6d5e925b8d6d3fc7b = $(`<div id="html_f2af95fb8f5a51d6d5e925b8d6d3fc7b" style="width: 100.0%; height: 100.0%;">Australia Hop 2</div>`)[0];
+                popup_13bbfd2a374880350358eed889f53816.setContent(html_f2af95fb8f5a51d6d5e925b8d6d3fc7b);
+            
+        
+
+        marker_ddafe3ed314996d79c0cfa5631b7eb4d.bindPopup(popup_13bbfd2a374880350358eed889f53816)
+        ;
+
+        
+    
+    
+                marker_ddafe3ed314996d79c0cfa5631b7eb4d.setIcon(icon_9d10c599b993dad61ab4fca405575e9b);
+            
+    
+            var marker_e3ad0b7cc440ae6bd8d06c8ba03c49f0 = L.marker(
+                [39.8854, -105.1139],
+                {
+}
+            ).addTo(map_5b21922ad60e6d3437bcb4b2a2c2a3c4);
+        
+    
+            var icon_52755e33913327f9df292025354cc33d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6f8bf824217405d1177f84f13f495e19 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3a7bdffaa85397f4a6b82444c5452dd1 = $(`<div id="html_3a7bdffaa85397f4a6b82444c5452dd1" style="width: 100.0%; height: 100.0%;">Australia Hop 3</div>`)[0];
+                popup_6f8bf824217405d1177f84f13f495e19.setContent(html_3a7bdffaa85397f4a6b82444c5452dd1);
+            
+        
+
+        marker_e3ad0b7cc440ae6bd8d06c8ba03c49f0.bindPopup(popup_6f8bf824217405d1177f84f13f495e19)
+        ;
+
+        
+    
+    
+                marker_e3ad0b7cc440ae6bd8d06c8ba03c49f0.setIcon(icon_52755e33913327f9df292025354cc33d);
+            
+    
+            var marker_098dbaae3259d42f9190d60f4fe36a45 = L.marker(
+                [50.1155, 8.6842],
+                {
+}
+            ).addTo(map_5b21922ad60e6d3437bcb4b2a2c2a3c4);
+        
+    
+            var icon_75903762ff7ded3f1db7d1e3bc42cf5b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e07c441e5aa722429f90331602b990cf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dfe59708cc192c21d2d4a9aa5bc24184 = $(`<div id="html_dfe59708cc192c21d2d4a9aa5bc24184" style="width: 100.0%; height: 100.0%;">Australia Hop 4</div>`)[0];
+                popup_e07c441e5aa722429f90331602b990cf.setContent(html_dfe59708cc192c21d2d4a9aa5bc24184);
+            
+        
+
+        marker_098dbaae3259d42f9190d60f4fe36a45.bindPopup(popup_e07c441e5aa722429f90331602b990cf)
+        ;
+
+        
+    
+    
+                marker_098dbaae3259d42f9190d60f4fe36a45.setIcon(icon_75903762ff7ded3f1db7d1e3bc42cf5b);
+            
+    
+            var marker_3f2e9a7e866ac5823e9294f26972a1a7 = L.marker(
+                [43.25, 76.9167],
+                {
+}
+            ).addTo(map_5b21922ad60e6d3437bcb4b2a2c2a3c4);
+        
+    
+            var icon_004d51be4b487cadf2e43c4584303d28 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_256b68aff2dee57de06c44069afae798 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_13baa3045955a3111ed1cbc144b70bba = $(`<div id="html_13baa3045955a3111ed1cbc144b70bba" style="width: 100.0%; height: 100.0%;">Australia Hop 5</div>`)[0];
+                popup_256b68aff2dee57de06c44069afae798.setContent(html_13baa3045955a3111ed1cbc144b70bba);
+            
+        
+
+        marker_3f2e9a7e866ac5823e9294f26972a1a7.bindPopup(popup_256b68aff2dee57de06c44069afae798)
+        ;
+
+        
+    
+    
+                marker_3f2e9a7e866ac5823e9294f26972a1a7.setIcon(icon_004d51be4b487cadf2e43c4584303d28);
+            
+    
+            var poly_line_bee29832a8f18a4aaaadc0de45f1355a = L.polyline(
+                [[44.4508, 26.0196], [50.1155, 8.6842], [52.5083, 5.475], [39.8854, -105.1139], [50.1155, 8.6842], [43.25, 76.9167]],
+                {"bubblingMouseEvents": true, "color": "purple", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "purple", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 2.5}
+            ).addTo(map_5b21922ad60e6d3437bcb4b2a2c2a3c4);
+        
+</script>
+</html>
